@@ -1,0 +1,166 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #04050a, #40255b);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.restart-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #3182ce;
+  color: white;
+  transition: background 0.3s;
+}
+
+.restart-btn:hover {
+  background: #2b6cb0;
+}
+
+
+.App {
+  background: #e7e9e3;
+  padding: 30px;
+  width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+.quiz-question {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #2b0606;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #101734;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.option-btn:hover {
+  background:#0a1a3b;
+  transform: scale(1.03);
+}
+
+.result {
+  font-size: 22px;
+  font-weight: bold;
+  color: #433a3a;
+}
+
+.congrats {
+  margin-top: 15px;
+  color: #38a169;
+  font-size: 20px;
+}
+.welcome {
+  text-align: center;
+}
+
+.welcome p {
+  margin: 15px 0;
+  color: #555;
+}
+
+.start-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  background: #0f4e2c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.start-btn:hover {
+  background: #2f855a;
+}
+.App.dark {
+  background: #1a202c; 
+  color: #e2e8f0;      
+}
+
+.App.dark .option-btn {
+  background: #4a5568;
+}
+
+.App.dark .option-btn:hover {
+  background: #2d3748;
+}
+
+.App.dark .start-btn {
+  background: #2c7a7b;
+}
+
+.App.dark .start-btn:hover {
+  background: #285e61;
+}
+
+.App.dark .congrats {
+  color: #1c954a;
+}
